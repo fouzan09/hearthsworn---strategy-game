@@ -84,3 +84,6 @@ input:not([type=range]){font:400 20px/1.2 Al,Georgia,serif;color:var(--bone);bac
 #ui:has(>.story,>.pick,>.card) >.bz{visibility:hidden}#ui:has(>.bz) :is(.top,.goal,.nav,.lb){visibility:hidden}
 @media(max-height:400px){.bz p{font-size:15.5px;line-height:1.25}.bz .dt h2{font-size:23px}.it{min-height:44px}.it b{font-size:17px}.bz .btn{min-height:44px}.bz{gap:5px;width:min(50vw,560px)}}
 @media(max-width:760px){.bz{width:54vw;padding-left:18px}.bz header{gap:6px}.bz .btn.sm{font-size:16px;padding-left:9px;padding-right:9px}.bz .seg{gap:3px}.bz header>.gold{font-size:15px}.goal{bottom:calc(var(--b) + 54px)}}
+.intro{z-index:60;pointer-events:auto}.skip{position:fixed;z-index:61;right:var(--r);bottom:var(--b);min-width:64px;min-height:44px;font-size:16px;color:#e6d9c4;opacity:0;transition:opacity .4s;text-shadow:0 1px 6px #000}
+#boot .bg{min-height:52px;padding:8px 34px;font:600 26px GG,serif;color:var(--bone);background:none;animation:pl 1.8s ease-in-out infinite}@keyframes pl{50%{color:var(--hot)}}#boot.rdy{cursor:pointer}#boot.rdy .bar,#boot.rdy p{display:none}
+.title .by{position:fixed;right:var(--r);bottom:var(--b);max-width:none;margin:0;font-size:15px;font-style:normal;color:#f0e4cf;text-align:right}

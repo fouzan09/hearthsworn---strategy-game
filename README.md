@@ -1,12 +1,18 @@
 <div align="center">
 
+<img src="pictures/icon.png" width="128" alt="Hearthsworn icon: a knight's helm with burning eyes and a crown of fire">
+
 # Hearthsworn
 
 **They burned your village and took your sister. You kept one ember. Raise an army around it.**
 
 A 3D medieval war game for iPhone and iPad, with a Kerala heart.
 
+**A game by Fouzan · Fouzan Productions**
+
 </div>
+
+![The Fouzan Productions logo, burned into the dark by one ember](pictures/studio.jpg)
 
 ![The title screen: your hero by the lake at sunset](pictures/title.jpg)
 
@@ -15,6 +21,14 @@ A 3D medieval war game for iPhone and iPad, with a Kerala heart.
 One night, Greenwith burns and your sister is taken. All you save is a lantern with one ember in it.
 
 From there you ride an open map of thirteen villages, towns and castles. You hire soldiers, win back places one by one, and rebuild your home from the ashes. Name your hero, your oldest friend and your sister yourself. Everyone else gets a random Malayali name, and you can change those too.
+
+## The opening
+
+The game starts like a film. One ember flies out of the dark and burns the studio name into the screen. Then come six shots cut to the beat of the drums: the lake, the Queen, the elephant, the march, a rearing horse and the hero. Last, the title lands with the sunset inside its letters.
+
+| A game by Fouzan | The title |
+|---|---|
+| ![The elephant walking into the lake at sunset](pictures/intro.jpg) | ![The title with the lake inside its letters](pictures/intro-title.jpg) |
 
 ## Fight on the front line
 
@@ -91,3 +105,9 @@ npm run dev
 ```
 
 Other people's software used here is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## Credits
+
+Created by **Fouzan** ([@fouzan09](https://github.com/fouzan09)), **Fouzan Productions**.
+
+© 2026 Fouzan Productions. All rights reserved.
