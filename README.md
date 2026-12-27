@@ -8,11 +8,7 @@
 
 A 3D medieval war game for iPhone and iPad, with a Kerala heart.
 
-**A game by Fouzan · Fouzan Productions**
-
 </div>
-
-![The Fouzan Productions logo, burned into the dark by one ember](pictures/studio.jpg)
 
 ![The title screen: your hero by the lake at sunset](pictures/title.jpg)
 
@@ -24,9 +20,9 @@ From there you ride an open map of thirteen villages, towns and castles. You hir
 
 ## The opening
 
-The game starts like a film. One ember flies out of the dark and burns the studio name into the screen. Then come six shots cut to the beat of the drums: the lake, the Queen, the elephant, the march, a rearing horse and the hero. Last, the title lands with the sunset inside its letters.
+The game starts like a film. One ember flies out of the dark and burns the studio logo into the screen. Then come six shots cut to the beat of the drums: the lake, the Queen, the elephant, the march, a rearing horse and the hero. Last, the title lands with the sunset inside its letters.
 
-| A game by Fouzan | The title |
+| One of the shots | The title |
 |---|---|
 | ![The elephant walking into the lake at sunset](pictures/intro.jpg) | ![The title with the lake inside its letters](pictures/intro-title.jpg) |
 
@@ -105,9 +101,5 @@ npm run dev
 ```
 
 Other people's software used here is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
-
-## Credits
-
-Created by **Fouzan** ([@fouzan09](https://github.com/fouzan09)), **Fouzan Productions**.
 
 © 2026 Fouzan Productions. All rights reserved.
